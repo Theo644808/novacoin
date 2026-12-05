@@ -1,130 +1,156 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NovaCoin - The Future of Digital Currency</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaCoin | NOVA</title>
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-body {
-    background: #080808;
-    color: white;
-    font-family: Arial, sans-serif;
-}
+        body {
+            background: #080808;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+        }
 
-header {
-    padding: 25px 8%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-bottom: 1px solid #29200c;
-}
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            border-bottom: 1px solid #292929;
+        }
 
-.logo {
-    color: #d4af37;
-    font-size: 28px;
-    font-weight: bold;
-}
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #d4af37;
+            font-size: 24px;
+            font-weight: bold;
+        }
 
-nav a {
-    color: white;
-    text-decoration: none;
-    margin-left: 25px;
-}
+        .logo img {
+            width: 55px;
+            height: 55px;
+            object-fit: contain;
+        }
 
-.hero {
-    text-align: center;
-    padding: 110px 20px;
-}
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+        }
 
-.hero h1 {
-    font-size: 65px;
-    color: #d4af37;
-    margin-bottom: 20px;
-}
+        nav a:hover {
+            color: #d4af37;
+        }
 
-.hero p {
-    color: #aaa;
-    font-size: 19px;
-    max-width: 650px;
-    margin: auto;
-    line-height: 1.7;
-}
+        .hero {
+            text-align: center;
+            padding: 120px 20px;
+        }
 
-.button {
-    display: inline-block;
-    margin-top: 35px;
-    padding: 16px 35px;
-    background: linear-gradient(45deg, #a67c00, #ffdf70);
-    color: black;
-    text-decoration: none;
-    font-weight: bold;
-    border-radius: 6px;
-}
+        .hero h1 {
+            color: #d4af37;
+            font-size: 65px;
+            margin-bottom: 20px;
+        }
 
-.stats {
-    display: flex;
-    justify-content: center;
-    gap: 30px;
-    flex-wrap: wrap;
-    padding: 50px 20px;
-}
+        .hero p {
+            color: #bbbbbb;
+            max-width: 600px;
+            margin: auto;
+            line-height: 1.7;
+        }
 
-.card {
-    background: #151515;
-    border: 1px solid #493a16;
-    padding: 35px;
-    width: 260px;
-    text-align: center;
-    border-radius: 12px;
-}
+        .button {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 15px 30px;
+            background: #d4af37;
+            color: #080808;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+        }
 
-.card h2 {
-    color: #d4af37;
-    margin-bottom: 15px;
-}
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            padding: 50px 20px;
+        }
 
-.card p {
-    color: #aaa;
-}
+        .card {
+            background: #151515;
+            border: 1px solid #9c7b20;
+            padding: 35px;
+            width: 240px;
+            text-align: center;
+            border-radius: 10px;
+        }
 
-.about {
-    text-align: center;
-    padding: 80px 20px;
-}
+        .card h2 {
+            color: #d4af37;
+            margin-bottom: 10px;
+        }
 
-.about h2 {
-    color: #d4af37;
-    font-size: 35px;
-    margin-bottom: 20px;
-}
+        .about {
+            text-align: center;
+            padding: 80px 20px;
+            max-width: 800px;
+            margin: auto;
+        }
 
-.about p {
-    color: #aaa;
-    max-width: 650px;
-    margin: auto;
-    line-height: 1.8;
-}
+        .about h2 {
+            color: #d4af37;
+            margin-bottom: 20px;
+        }
 
-footer {
-    text-align: center;
-    padding: 30px;
-    color: #777;
-    border-top: 1px solid #29200c;
-}
-</style>
+        .about p {
+            color: #bbbbbb;
+            line-height: 1.8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #777777;
+            border-top: 1px solid #292929;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 42px;
+            }
+
+            header {
+                padding: 15px;
+            }
+
+            nav a {
+                margin-left: 10px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
 <header>
-    <div class="logo">NOVA COIN</div>
+    <div class="logo">
+        <img src="b6981a9f-36ab-4bfd-8ec0-ea5c77c6f0b3.png" alt="NovaCoin Logo">
+        NOVA COIN
+    </div>
+
     <nav>
         <a href="#about">About</a>
         <a href="#token">Token</a>
@@ -133,11 +159,13 @@ footer {
 
 <section class="hero">
     <h1>NOVACOIN</h1>
+
     <p>
         A new vision for digital currency.
         Discover the NovaCoin project and our vision
         for the future of decentralized technology.
     </p>
+
     <a href="#about" class="button">EXPLORE NOVACOIN</a>
 </section>
 
@@ -149,12 +177,17 @@ footer {
     </div>
 
     <div class="card">
-        <h2>21 Million</h2>
+        <h2>21,000,000</h2>
         <p>Maximum Supply</p>
     </div>
 
     <div class="card">
-        <h2>Base</h2>
+        <h2>8</h2>
+        <p>Decimals</p>
+    </div>
+
+    <div class="card">
+        <h2>BASE</h2>
         <p>Planned Blockchain</p>
     </div>
 
@@ -162,17 +195,23 @@ footer {
 
 <section class="about" id="about">
     <h2>About NovaCoin</h2>
+
     <p>
-        NovaCoin is an independent cryptocurrency project
-        focused on transparency, accessibility and
-        decentralized technology.
-        Our goal is to build a community around NOVA.
+        NovaCoin is a digital currency project designed
+        with a vision of transparency, accessibility
+        and innovation.
+
+        Our goal is to build a community around
+        the future of digital finance.
     </p>
 </section>
 
 <footer>
     © 2026 NovaCoin. All rights reserved.
+    <br><br>
+    Project website. NovaCoin is not yet launched on Base.
 </footer>
 
 </body>
 </html>
+```
