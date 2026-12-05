@@ -2,162 +2,195 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NovaCoin | NOVA</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<title>NovaCoin | NOVA</title>
 
-        body {
-            background: #080808;
-            color: #ffffff;
-            font-family: Arial, sans-serif;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 20px 8%;
-            border-bottom: 1px solid #292929;
-        }
+body {
+    background: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+}
 
-        .logo {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            color: #d4af37;
-            font-size: 24px;
-            font-weight: bold;
-        }
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 7%;
+    border-bottom: 1px solid #292929;
+    flex-wrap: wrap;
+    gap: 15px;
+}
 
-        .logo img {
-            width: 55px;
-            height: 55px;
-            object-fit: contain;
-        }
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #d4af37;
+    font-size: 24px;
+    font-weight: bold;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 25px;
-        }
+.logo img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
 
-        nav a:hover {
-            color: #d4af37;
-        }
+nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
 
-        .hero {
-            text-align: center;
-            padding: 120px 20px;
-        }
+nav a {
+    color: white;
+    text-decoration: none;
+}
 
-        .hero h1 {
-            color: #d4af37;
-            font-size: 65px;
-            margin-bottom: 20px;
-        }
+nav a:hover {
+    color: #d4af37;
+}
 
-        .hero p {
-            color: #bbbbbb;
-            max-width: 600px;
-            margin: auto;
-            line-height: 1.7;
-        }
+.button {
+    background: #d4af37;
+    color: black;
+    padding: 13px 22px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+}
 
-        .button {
-            display: inline-block;
-            margin-top: 30px;
-            padding: 15px 30px;
-            background: #d4af37;
-            color: #080808;
-            text-decoration: none;
-            font-weight: bold;
-            border-radius: 5px;
-        }
+.button:hover {
+    background: #f0cf62;
+}
 
-        .stats {
-            display: flex;
-            justify-content: center;
-            gap: 25px;
-            flex-wrap: wrap;
-            padding: 50px 20px;
-        }
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+}
 
-        .card {
-            background: #151515;
-            border: 1px solid #9c7b20;
-            padding: 35px;
-            width: 240px;
-            text-align: center;
-            border-radius: 10px;
-        }
+.hero h1 {
+    font-size: 65px;
+    color: #d4af37;
+    margin-bottom: 20px;
+}
 
-        .card h2 {
-            color: #d4af37;
-            margin-bottom: 10px;
-        }
+.hero p {
+    color: #bbbbbb;
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.8;
+}
 
-        .about {
-            text-align: center;
-            padding: 80px 20px;
-            max-width: 800px;
-            margin: auto;
-        }
+.hero .button {
+    display: inline-block;
+    margin-top: 30px;
+}
 
-        .about h2 {
-            color: #d4af37;
-            margin-bottom: 20px;
-        }
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding: 50px 20px;
+}
 
-        .about p {
-            color: #bbbbbb;
-            line-height: 1.8;
-        }
+.card {
+    background: #151515;
+    border: 1px solid #9c7b20;
+    padding: 35px;
+    width: 240px;
+    text-align: center;
+    border-radius: 10px;
+}
 
-        footer {
-            text-align: center;
-            padding: 30px;
-            color: #777777;
-            border-top: 1px solid #292929;
-        }
+.card h2 {
+    color: #d4af37;
+    margin-bottom: 12px;
+}
 
-        @media (max-width: 600px) {
-            .hero h1 {
-                font-size: 42px;
-            }
+.about {
+    text-align: center;
+    padding: 80px 20px;
+    max-width: 800px;
+    margin: auto;
+}
 
-            header {
-                padding: 15px;
-            }
+.about h2 {
+    color: #d4af37;
+    margin-bottom: 20px;
+}
 
-            nav a {
-                margin-left: 10px;
-            }
-        }
-    </style>
+.about p {
+    color: #bbbbbb;
+    line-height: 1.8;
+}
+
+.wallet-status {
+    text-align: center;
+    color: #d4af37;
+    margin: 20px;
+    overflow-wrap: anywhere;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #777;
+    border-top: 1px solid #292929;
+}
+
+@media(max-width: 600px) {
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+}
+</style>
 </head>
 
 <body>
 
 <header>
+
     <div class="logo">
-        <img src="b6981a9f-36ab-4bfd-8ec0-ea5c77c6f0b3.png" alt="NovaCoin Logo">
+        <img src="b6981a9f-36ab-4bfd-8ec0-ea5c77c6f0b3.png"
+        alt="NovaCoin Logo">
         NOVA COIN
     </div>
 
     <nav>
         <a href="#about">About</a>
         <a href="#token">Token</a>
+
+        <button id="connectWallet" class="button">
+            Connect Wallet
+        </button>
     </nav>
+
 </header>
 
 <section class="hero">
+
     <h1>NOVACOIN</h1>
 
     <p>
@@ -166,7 +199,10 @@
         for the future of decentralized technology.
     </p>
 
-    <a href="#about" class="button">EXPLORE NOVACOIN</a>
+    <a href="#about" class="button">
+        EXPLORE NOVACOIN
+    </a>
+
 </section>
 
 <section class="stats" id="token">
@@ -194,6 +230,7 @@
 </section>
 
 <section class="about" id="about">
+
     <h2>About NovaCoin</h2>
 
     <p>
@@ -204,13 +241,91 @@
         Our goal is to build a community around
         the future of digital finance.
     </p>
+
 </section>
+
+<div class="wallet-status" id="walletStatus">
+    Wallet not connected
+</div>
 
 <footer>
     © 2026 NovaCoin. All rights reserved.
     <br><br>
     Project website. NovaCoin is not yet launched on Base.
 </footer>
+
+<script>
+
+const connectButton = document.getElementById("connectWallet");
+const walletStatus = document.getElementById("walletStatus");
+
+let connectedAccount = null;
+
+async function connectWallet() {
+
+    if (!window.ethereum) {
+        alert("Please install MetaMask first!");
+        return;
+    }
+
+    try {
+
+        const accounts = await window.ethereum.request({
+            method: "eth_requestAccounts"
+        });
+
+        connectedAccount = accounts[0];
+
+        updateWallet();
+
+    } catch (error) {
+
+        console.error(error);
+        alert("Wallet connection cancelled.");
+
+    }
+}
+
+function updateWallet() {
+
+    if (!connectedAccount) return;
+
+    const shortAddress =
+        connectedAccount.substring(0, 6) +
+        "..." +
+        connectedAccount.substring(connectedAccount.length - 4);
+
+    connectButton.textContent = shortAddress;
+
+    walletStatus.textContent =
+        "Connected wallet: " + shortAddress;
+}
+
+connectButton.addEventListener("click", connectWallet);
+
+if (window.ethereum) {
+
+    window.ethereum.on("accountsChanged", function(accounts) {
+
+        if (accounts.length === 0) {
+
+            connectedAccount = null;
+
+            connectButton.textContent = "Connect Wallet";
+            walletStatus.textContent = "Wallet not connected";
+
+        } else {
+
+            connectedAccount = accounts[0];
+            updateWallet();
+
+        }
+
+    });
+
+}
+
+</script>
 
 </body>
 </html>
